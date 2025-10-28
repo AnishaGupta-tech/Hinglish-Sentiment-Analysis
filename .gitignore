@@ -1,0 +1,4 @@
+hinglish-sentiment-analysis/models/
+models/
+*.bin
+*.safetensors
